@@ -655,3 +655,57 @@ footer {
     border-color: #38bdf8;
     box-shadow: 0 0 35px rgba(56, 189, 248, 0.3);
 }
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 5% 60px;
+    }
+
+    .home-text {
+        width: 100%;
+    }
+
+    .profile {
+        width: 260px !important;
+        height: 260px !important;
+        flex: 0 0 260px !important;
+        margin-top: 30px;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #contact {
+        padding: 70px 5%;
+    }
+
+    .about,
+    .project {
+        padding: 25px;
+    }
+
+    .btn {
+        display: inline-block;
+        margin: 5px;
+    }
+}
